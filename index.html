@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090806">
+<title>PiBoDeee — Барон Бараньей империи</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="foil" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b27c32"/><stop offset=".35" stop-color="#ffe4a3"/><stop offset=".62" stop-color="#bd8f42"/><stop offset="1" stop-color="#f6ce80"/></linearGradient>
+<symbol id="corner" viewBox="0 0 150 150">
+<path d="M1 149V1H149L97 11H75L11 75V97Z" fill="#080705"/>
+<g fill="none" stroke="url(#foil)">
+<path d="M1 149V1H149M6 140V46L46 6H140M12 100V61L61 12H100M18 86V43L43 18H86M7 72L72 7M7 37L37 7M7 20L20 7"/>
+<path d="M1 47H31V17H47V1M1 17H17V1M17 1V31H1" stroke-width="1.5"/>
+<path d="M6 6L53 53M18 43L43 43V18" />
+</g>
+<path fill="url(#foil)" d="M0 0L14 0L5 5L0 14ZM7 7L15 10L10 15ZM20 20L29 23L23 29ZM29 29L54 37L37 54ZM35 35L58 58L43 38ZM19 75L22 64L61 25L54 38ZM18 64L27 41L36 42ZM64 18L41 27L42 36ZM5 62L8 78L6 145ZM62 5L78 8L145 6Z" fill-rule="evenodd"/>
+<path d="M51 51L63 57L57 63ZM66 66L72 69L69 72Z" fill="#ecc076"/>
+</symbol>
+<symbol id="edge" viewBox="0 0 24 126">
+<path d="M12 0L15 42L23 63L15 84L12 126L9 84L1 63L9 42Z" stroke="#996d2d" fill="#090704"/>
+<path d="M12 19L14 48L20 63L14 78L12 107L10 78L4 63L10 48ZM12 46L7 63L12 80L17 63ZM12 54L15 63L12 72L9 63Z" fill="url(#foil)" fill-rule="evenodd"/>
+</symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 2V21M5 14L12 21L19 14" fill="none" stroke="currentColor" stroke-width="1.65"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M4 20L20 4M5 4H20V19" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M3 3L21 21M3 21L21 3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.17c-3.25.71-3.93-1.37-3.93-1.37-.53-1.36-1.3-1.72-1.3-1.72-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.04 1.8 2.74 1.28 3.41.98.11-.76.41-1.27.75-1.57-2.59-.3-5.3-1.3-5.3-5.77 0-1.28.45-2.32 1.2-3.13-.12-.3-.52-1.49.12-3.09 0 0 .99-.31 3.2 1.2a11 11 0 0 1 5.86 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.8.12 3.09.75.81 1.2 1.85 1.2 3.13 0 4.49-2.72 5.46-5.32 5.76.42.36.79 1.07.79 2.16v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+<symbol id="wing" viewBox="0 0 190 26">
+<path fill="url(#foil)" d="M0 9L148 8L155 11ZM27 15L154 14L148 17ZM68 20L145 19L137 21ZM155 12L161 8L167 12L161 16ZM168 12L178 2L188 12L178 22ZM170 12L178 20L186 12L178 4ZM174 12L178 8L182 12L178 16Z" fill-rule="evenodd"/>
+</symbol>
+</defs>
+</svg>
+<div class="shell">
+<header id="top">
+<a class="brand" href="#top"><img class="crest" src="images/crest.webp" alt="">PiBoDeee</a>
+<nav id="navigation" aria-label="Основное меню">
+<a class="active" href="#top">Профиль</a><a href="#honours">Заслуги</a><a href="#collection">Коллекция</a><a href="#club">Членство</a>
+</nav>
+<a class="btn github" href="https://github.com/pibodeee" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#gh"/></svg>GitHub<svg aria-hidden="true"><use href="#out"/></svg></a>
+<button class="menu" aria-label="Меню" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5H25M6 12H25M1 19H25"/></svg></button>
+</header>
+<main>
+<section class="hero" aria-label="Профиль">
+<div class="frame" aria-hidden="true">
+<svg class="corner" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="corner" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="corner" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="corner" viewBox="0 0 150 150"><use href="#corner"/></svg>
+<svg class="edge" viewBox="0 0 24 126"><use href="#edge"/></svg><svg class="edge right" viewBox="0 0 24 126"><use href="#edge"/></svg>
+</div>
+<figure class="portrait"><img src="images/baron.webp" alt="Парадный портрет PiBoDeee в костюме-тройке с золотой вышивкой, цепями и запонками"></figure>
+<div class="intro">
+<svg class="crown" viewBox="0 0 340 66" aria-hidden="true">
+<g id="crownL" fill="url(#foil)"><path d="M1 28L125 27L131 31H39ZM33 35L131 34L135 38H58ZM62 42L134 41L137 44H83ZM88 48L137 47L139 50ZM116 24L121 20L126 24L121 25ZM131 16L113 2L128 18ZM141 11L131 0L138 12ZM151 8L147 0L149 9Z"/></g><use href="#crownL" transform="translate(340 0) scale(-1 1)"/>
+<g fill="url(#foil)" fill-rule="evenodd">
+<path d="M132 20L151 33L151 15L162 28L170 6L178 28L189 15L189 33L208 20L196 48Q170 43 144 48ZM139 28L146 44L154 43ZM201 28L194 44L186 43ZM170 18L165 32L170 40L175 32ZM153 23L157 41L163 34ZM187 23L183 41L177 34Z"/>
+<path d="M144 50Q170 45 196 50V54Q170 49 144 54ZM146 56Q170 51 194 56V58Q170 54 146 58ZM170 0L174 5L170 10L166 5ZM151 9L154 12L151 15L148 12ZM189 9L192 12L189 15L186 12ZM131 15L134 18L131 21L128 18ZM209 15L212 18L209 21L206 18Z"/>
+</g></svg>
+<div class="label">V.V.I.P Вайбкодер</div>
+<h1 class="gold">PiBoDeee</h1>
+<p class="rank">Барон Бараньей империи</p>
+<svg class="rule" viewBox="0 0 400 20" aria-hidden="true"><path fill="url(#foil)" fill-rule="evenodd" d="M0 10L163 9L172 10L163 11ZM174 10L180 6L186 10L180 14ZM188 10L200 0L212 10L200 20ZM191 10L200 17L209 10L200 3ZM195 10L200 6L205 10L200 14ZM214 10L220 6L226 10L220 14ZM228 10L237 9L400 10L237 11Z"/></svg>
+<blockquote>«Рога по крови. Код по наитию»</blockquote>
+<div class="buttons">
+<a class="btn primary" href="#honours">Список заслуг<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<button class="btn" data-open="arms"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L21 5V11Q21 17 12 22Q3 17 3 11V5ZM12 5V19M6 8H18"/></svg>Герб рода</button>
+</div>
+</div>
+<svg class="jewel" viewBox="0 0 200 68" aria-hidden="true">
+<path d="M0 29H68L100 3L132 29H200V35H130L100 64L70 35H0Z" fill="#090806"/>
+<path d="M0 29H65L100 3L135 29H200M0 34H68L100 64L132 34H200M49 34L80 49L89 54M151 34L120 49L111 54M74 32L100 10L126 32L100 57Z" stroke="url(#foil)" fill="none"/>
+<path d="M100 14L105 29L121 32L105 36L100 53L95 36L79 32L95 29ZM100 24L97 32L100 42L103 32ZM40 31L46 27L52 31L46 35ZM148 31L154 27L160 31L154 35Z" fill="url(#foil)" fill-rule="evenodd"/>
+</svg>
+</section>
+<section id="honours" class="honours">
+<div class="heading"><svg class="wing" viewBox="0 0 190 26" aria-hidden="true"><use href="#wing"/></svg><h2 class="gold">Заслуги барона</h2><svg class="wing flip" viewBox="0 0 190 26" aria-hidden="true"><use href="#wing"/></svg></div>
+<div class="list">
+<article class="award">
+<div class="index">I</div>
+<svg class="icon" viewBox="0 0 88 88" aria-hidden="true" fill="none" stroke="url(#foil)" stroke-width="1.8" stroke-linejoin="round">
+<path d="M44 4L80 23V64L44 84L8 64V23ZM8 23L44 43L80 23M44 43V84M8 32L16 36V43L23 47V40L30 44V55L37 59V52L44 56L52 52V60L60 55V44L69 39V46L75 43V37L80 34"/>
+<path stroke-width="1" d="M17 18L53 38M26 13L62 33M35 9L71 28M17 28L53 9M26 33L62 14M35 38L71 19"/>
+<path fill="currentColor" stroke="none" d="M13 46L18 49V55L13 52ZM25 56L31 59V66L25 63ZM34 67L40 70V75L34 72ZM63 54L68 51V56L63 59ZM71 58L76 55V60L71 63ZM51 67L56 64V70L51 73Z"/>
+</svg>
+<h3>За освоение<br>лимитов Codex</h3>
+<p class="copy">Мод для Minecraft находится в&nbsp;разработке. Лимиты Codex расходуются в&nbsp;промышленных масштабах.</p>
+</article>
+<article class="award">
+<div class="index">II</div>
+<svg class="icon" viewBox="0 0 88 88" aria-hidden="true" fill="none" stroke="url(#foil)" stroke-width="1.8" stroke-linejoin="round">
+<path d="M44 23Q29 11 9 14V63Q28 61 44 73Q60 61 79 63V14Q59 11 44 23V73M9 20H3V69Q27 67 41 78H47Q61 67 85 69V20H79"/>
+<path d="M11 59Q29 58 41 67M47 67Q59 58 77 59M11 18Q29 17 41 27M47 27Q59 17 77 18" stroke-width="1.2"/>
+<path d="M29 30L18 38L29 48M59 30L70 38L59 48M52 30L47 50" stroke-width="2.7"/>
+</svg>
+<h3>За постоянство<br>в&nbsp;науках</h3>
+<p class="copy">К изучению языков программирования не&nbsp;приступал. Продвижение за&nbsp;весь срок наблюдения — 0&nbsp;аттометров.</p>
+</article>
+<article class="award">
+<div class="index">III</div>
+<svg class="icon" viewBox="0 0 88 88" aria-hidden="true" fill="none" stroke="url(#foil)" stroke-width="1.8" stroke-linejoin="round">
+<path d="M26 64Q42 34 78 5Q67 7 55 15L48 25L50 18Q36 26 33 45L31 39Q27 45 29 57M78 5Q74 24 61 35L52 36L57 39Q48 48 36 49M67 17Q44 39 34 54"/>
+<path d="M15 57H37V63H15ZM17 63Q17 66 8 71V81H44V71Q35 66 35 63M8 73H44M12 77H40M19 66H33M50 81H80M50 77H72"/>
+<path d="M63 14L60 22L67 21M53 22L50 31L59 30M44 30L41 40L49 39" stroke-width="1.15"/>
+</svg>
+<h3>За службу<br>русскому слову</h3>
+<p class="copy">По итогам ЕГЭ по&nbsp;русскому языку барону присуждены 52&nbsp;балла.</p>
+</article>
+<article class="award">
+<div class="index">IV</div>
+<svg class="icon" viewBox="0 0 88 88" aria-hidden="true" fill="none" stroke="url(#foil)" stroke-width="1.8" stroke-linejoin="round">
+<g id="horn"><path d="M44 25C21 -3 -5 22 7 46C14 60 30 55 28 43C27 35 15 34 16 42C16 47 23 48 23 43M13 49C4 36 16 15 31 32M28 34L34 46L30 51L36 68L44 75M30 43L37 47L35 50L31 48M23 55L29 62L34 63M44 61L39 59L44 65V68L40 70M44 29L38 35L35 31M44 39L39 32M10 19L19 28M18 14L23 26M28 14L27 29M5 30L14 33"/></g>
+<use href="#horn" transform="translate(88 0) scale(-1 1)"/>
+<path d="M36 72L44 82L52 72M44 4L48 10L44 16L40 10Z"/>
+</svg>
+<h3>За сохранение<br>рода</h3>
+<p class="copy">Собрал обширную коллекцию плюшевых баранов. Каждый экземпляр признан кровным родственником.</p>
+</article>
+</div>
+</section>
+<section class="plush" id="collection">
+<button class="photo" data-open="gallery" aria-label="Увеличить семейный портрет">
+<img src="images/collection.webp" alt="Множество плюшевых баранов с закрученными рогами в парадных нарядах"><span aria-hidden="true">
+<svg class="corner" viewBox="0 0 150 150" aria-hidden="true"><use href="#corner"/></svg><svg class="corner" viewBox="0 0 150 150" aria-hidden="true"><use href="#corner"/></svg><svg class="corner" viewBox="0 0 150 150" aria-hidden="true"><use href="#corner"/></svg><svg class="corner" viewBox="0 0 150 150" aria-hidden="true"><use href="#corner"/></svg>
+</span></button>
+<div><p class="caps sub">Частная коллекция</p>
+<h2 class="gold">Фамильная галерея</h2>
+<p class="copy">На парадном портрете представлена лишь часть плюшевой родни барона. Остальные члены семьи в&nbsp;кадр не&nbsp;поместились.</p>
+<button class="textlink caps" data-open="gallery">Семейный портрет<svg aria-hidden="true"><use href="#out"/></svg></button>
+</div>
+</section>
+<section class="club" id="club">
+<p class="caps sub">Почётное членство</p>
+<h2 class="gold">NEVERWIN-Team</h2>
+<p class="copy">Барон принят в&nbsp;организацию по&nbsp;личной рекомендации близкого друга. Графа «Особые заслуги» оставлена пустой.</p>
+<a class="btn" href="https://github.com/NEVERWIN-Team" target="_blank" rel="noopener noreferrer">Организация на GitHub<svg aria-hidden="true"><use href="#out"/></svg></a>
+</section>
+</main>
+<footer><a class="brand" href="#top"><img class="crest" alt="">PiBoDeee</a><a href="#top" class="caps textlink">Наверх<svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+</div>
+<dialog id="arms" aria-labelledby="arms-title">
+<button class="close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+<img alt="Золотой герб с коронованным бараном">
+<h2 class="gold" id="arms-title">Герб рода PiBoDeee</h2><blockquote>«Рога по крови. Код по наитию»</blockquote>
+</dialog>
+<dialog id="gallery" aria-label="Семейный портрет">
+<img alt="Парадное собрание плюшевых баранов">
+<button class="close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+</dialog>
+<script>
+const $=s=>document.querySelector(s)
+$('footer .crest').src=$('#arms img').src=$('header .crest').src
+$('#gallery img').src=$('.photo img').src
+const menu=$('.menu'),nav=$('nav')
+function showMenu(open){
+ nav.classList.toggle('show',open)
+ menu.setAttribute('aria-expanded',String(open))
+}
+menu.onclick=()=>showMenu(!nav.classList.contains('show'))
+document.addEventListener('click',e=>{if(!menu.contains(e.target))showMenu(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('show')){showMenu(false);menu.focus()}})
+document.querySelectorAll('[data-open]').forEach(button=>{
+ const modal=document.getElementById(button.dataset.open)
+ button.onclick=()=>modal.showModal()
+ modal.querySelector('.close').onclick=()=>modal.close()
+ modal.onclick=e=>{if(e.target===modal)modal.close()}
+})
+</script>
+</body></html>
